@@ -122,28 +122,28 @@ All tests are written using **pytest** and **FastAPI’s TestClient**.
 
 ## ✅ Test Coverage Highlights
 
-### 🩺 Health & Smoke
+### Health & Smoke
 - Confirms API availability (`GET /health`)
 - Fast failure detection if service is down
 
-### 👤 User Management
+### User Management
 - Valid user creation (`201 Created`)
 - Duplicate email detection (`409 Conflict`)
 - Email/password validation (`422 Unprocessable Entity`)
 
-### 🔐 Authentication & Authorization
+### Authentication & Authorization
 - Token generation for valid credentials
 - Rejection of invalid or missing tokens
 - Authorization enforcement on all protected endpoints
 
-### 📝 Task Management
+### Task Management
 - Create, list, update, and delete tasks
 - Ownership enforcement (user A cannot access user B’s data)
 - Data isolation between users
 - Database persistence verification
 - Proper handling of non-existent resources (`404 Not Found`)
 
-### ⚠️ Validation & Edge Cases
+### Validation & Edge Cases
 - Empty or invalid fields
 - Long titles
 - Duplicate task titles
